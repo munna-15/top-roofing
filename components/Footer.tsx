@@ -97,8 +97,8 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-5 text-center text-sm">
-        © <Year /> {site.businessName}. License #{site.licenseNumber}. All
-        rights reserved.
+        © <Year /> {site.businessName}. Licensed & Insured in PA
+        {site.licenseNumber}. All rights reserved.
       </div>
     </footer>
   );

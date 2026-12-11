@@ -32,7 +32,7 @@ export default function Header() {
           <span className="hidden shrink-0 items-center gap-5 md:flex">
             <span>{site.hours}</span>
             <span className="text-white/30">|</span>
-            <span>License #{site.licenseNumber}</span>
+            <span>Licensed & Insured in PA{site.licenseNumber}</span>
           </span>
 
           <a

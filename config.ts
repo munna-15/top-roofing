@@ -162,7 +162,7 @@ export const site = {
   trust: [
     {
       icon: "badge-check" as IconName,
-      title: "Licensed & Insured in PA",
+      title: "Serving Westmoreland & Allegheny Counties",
       text: "As represented in the supplied business information.",
     },
     {
@@ -326,7 +326,7 @@ export const site = {
   projectsIntro: {
     eyebrow: "Our work",
     title: "Exterior transformations that make a difference.",
-    sub: "Explore the before-and-after showcase. Replace demo imagery with verified Top Roofing Solutions project photos before presenting it as completed client work.",
+    sub: "Project Showcase (Sample Gallery — Ready for Your Project Photos)",
   },
 
   projects: [
