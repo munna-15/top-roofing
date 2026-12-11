@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 8rem;
+}
+
+@theme inline {
+  --color-brand: var(--primary);
+  --color-accent: var(--accent);
+  --color-surface: var(--bg);
+  --color-soft: var(--soft);
+  --color-ink: var(--dark);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-head: var(--font-archivo), system-ui, sans-serif;
+}
+
+:root {
+  --primary: #0b2545;
+  --accent: #d62828;
+  --bg: #ffffff;
+  --soft: #f2f5fa;
+  --dark: #071a33;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+  }
+  body {
+    @apply bg-surface font-sans text-[17px] leading-relaxed text-slate-600 antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-head font-extrabold leading-[1.08] tracking-tight text-brand;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-7xl px-5;
+  }
+  .sec {
+    @apply py-16 md:py-24;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-accent px-6 py-3.5 font-bold text-white shadow-lg shadow-accent/25 transition duration-200 hover:-translate-y-0.5 hover:brightness-110;
+  }
+  .btn-navy {
+    @apply bg-brand shadow-brand/25;
+  }
+  .btn-white {
+    @apply bg-white text-accent shadow-black/10;
+  }
+  .btn-outline {
+    @apply border-2 border-white/60 bg-transparent text-white shadow-none hover:bg-white hover:text-brand hover:brightness-100;
+  }
+  .btn-outline-dark {
+    @apply border-2 border-brand/25 bg-transparent text-brand shadow-none hover:border-brand hover:bg-brand hover:text-white hover:brightness-100;
+  }
+  .card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  .field {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-slate-800 transition placeholder:text-slate-400 focus:border-accent focus:ring-2 focus:ring-accent/25 focus:outline-none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
